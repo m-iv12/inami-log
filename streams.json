@@ -16793,5 +16793,19 @@
   "own": true,
   "game": "OW",
   "collabs": []
+ },
+ {
+  "id": "hYnDxKpE6vw",
+  "title": "【 とり集 】12月もよろしくお願いします【 伊波ライ / にじさんじ 】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-01T14:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=hYnDxKpE6vw",
+  "thumb": "https://i.ytimg.com/vi/hYnDxKpE6vw/mqdefault.jpg?v=6b0ec797",
+  "channel": "伊波ライ / Inami Rai【にじさんじ】",
+  "own": true,
+  "game": "とり集",
+  "collabs": []
  }
 ]
