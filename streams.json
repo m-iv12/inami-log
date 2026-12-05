@@ -16835,5 +16835,19 @@
   "own": true,
   "game": "アークナイツ：エンドフィールド",
   "collabs": []
+ },
+ {
+  "id": "LiMzDI9AL2g",
+  "title": "【 #伊波3Dライブ_Behavior 】InamiRai 3DLive \"Behavior\"【 伊波ライ / にじさんじ 】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-05T11:59:06Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=LiMzDI9AL2g",
+  "thumb": "https://i.ytimg.com/vi/LiMzDI9AL2g/mqdefault.jpg?v=6b0d29a6",
+  "channel": "伊波ライ / Inami Rai【にじさんじ】",
+  "own": true,
+  "game": "伊波3Dライブ_Behavior",
+  "collabs": []
  }
 ]
