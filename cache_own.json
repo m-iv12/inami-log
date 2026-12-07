@@ -15588,11 +15588,11 @@
   "channel": "伊波ライ / Inami Rai【にじさんじ】",
   "channel_id": "UCz89MGFBrAqwJ5xMr5weSuA",
   "url": "https://www.youtube.com/watch?v=FuveO-WSJmA",
-  "thumb": "https://i.ytimg.com/vi/FuveO-WSJmA/mqdefault.jpg?v=6b16aeb9",
+  "thumb": "https://i.ytimg.com/vi/FuveO-WSJmA/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-07T14:01:17Z",
-  "end": null,
+  "end": "2026-12-07T15:33:50Z",
   "own": true
  }
 }
