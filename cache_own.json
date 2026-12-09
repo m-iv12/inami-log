@@ -15630,11 +15630,11 @@
   "channel": "伊波ライ / Inami Rai【にじさんじ】",
   "channel_id": "UCz89MGFBrAqwJ5xMr5weSuA",
   "url": "https://www.youtube.com/watch?v=6AXpn90aEzc",
-  "thumb": "https://i.ytimg.com/vi/6AXpn90aEzc/mqdefault.jpg?v=6b194091",
+  "thumb": "https://i.ytimg.com/vi/6AXpn90aEzc/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-09T12:00:57Z",
-  "end": null,
+  "end": "2026-12-09T14:55:25Z",
   "own": true
  }
 }
