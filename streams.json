@@ -16961,5 +16961,19 @@
   "own": true,
   "game": "VALORANT",
   "collabs": []
+ },
+ {
+  "id": "tD4BSQd20wM",
+  "title": "【 VCR STORY 】#1 新しい物語が始まる【 伊波ライ / にじさんじ 】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-13T08:45:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=tD4BSQd20wM",
+  "thumb": "https://i.ytimg.com/vi/tD4BSQd20wM/mqdefault.jpg?v=6b1e5545",
+  "channel": "伊波ライ / Inami Rai【にじさんじ】",
+  "own": true,
+  "game": "VCR STORY",
+  "collabs": []
  }
 ]
