@@ -17022,11 +17022,11 @@
   "id": "tpYVr-cvjec",
   "title": "【 マリオカートワールド 】格付けマリカ ~ずっと1位視点~【 伊波ライ / にじさんじ 】",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-18T11:08:31Z",
-  "end": null,
+  "end": "2026-12-18T13:15:48Z",
   "url": "https://www.youtube.com/watch?v=tpYVr-cvjec",
-  "thumb": "https://i.ytimg.com/vi/tpYVr-cvjec/mqdefault.jpg?v=6b24fa83",
+  "thumb": "https://i.ytimg.com/vi/tpYVr-cvjec/mqdefault.jpg",
   "channel": "伊波ライ / Inami Rai【にじさんじ】",
   "own": true,
   "game": "マリオカートワールド",
@@ -17037,5 +17037,19 @@
     "url": "https://www.youtube.com/watch?v=xlzBcClRb4A"
    }
   ]
+ },
+ {
+  "id": "xR8yWlDwb_Y",
+  "title": "【 VCR STORY 】#5 金稼ぐぞ～～～【 伊波ライ / にじさんじ 】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-18T13:23:26Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=xR8yWlDwb_Y",
+  "thumb": "https://i.ytimg.com/vi/xR8yWlDwb_Y/mqdefault.jpg?v=6b253345",
+  "channel": "伊波ライ / Inami Rai【にじさんじ】",
+  "own": true,
+  "game": "VCR STORY",
+  "collabs": []
  }
 ]
