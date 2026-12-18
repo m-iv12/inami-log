@@ -15772,9 +15772,9 @@
   "url": "https://www.youtube.com/watch?v=xR8yWlDwb_Y",
   "thumb": "https://i.ytimg.com/vi/xR8yWlDwb_Y/mqdefault.jpg?v=6b253345",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-18T13:23:26Z",
-  "end": null,
+  "end": "2026-12-18T18:01:04Z",
   "own": true
  }
 }
